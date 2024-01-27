@@ -1,0 +1,1 @@
+Welcome to the triangraph wiki! This is a space for me to record all of the theory, documentation, and reference information for TrianGraph.
